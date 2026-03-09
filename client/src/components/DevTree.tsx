@@ -102,8 +102,6 @@ export const DevTree = ({ data }: TDevTreeProps) => {
                                     </SortableContext>
                                 </div>
                             </DndContext>
-
-
                         </div>
                     </div>
                 </main>
